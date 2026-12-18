@@ -1,0 +1,17 @@
+{
+  "name": "doc-docs-as-code-linting-ci",
+  "displayName": "Setting Up Docs-as-Code Workflows with Link Checks and Style Linting (Thiết lập quy trình Docs-as-Code với kiểm tra liên kết và Linting CI)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-docs-as-code-linting-ci",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Setting Up Docs-as-Code Workflows with Link Checks and Style Linting | Thiết lập quy trình Docs-as-Code với kiểm tra liên kết và Linting CI - Cấu hình quy trình Docs-as-Code tự động",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-docs-as-code-linting-ci (Thiết lập quy trình Docs-as-Code với kiểm tra liên kết và Linting CI) to my current task",
+    "Validate inputs and checklist for doc-docs-as-code-linting-ci"
+  ]
+}
